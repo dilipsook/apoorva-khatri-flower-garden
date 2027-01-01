@@ -1,0 +1,5 @@
+# Exclude original third-party reference video
+@arpita_techai*.MP4
+@arpita_techai*.mp4
+*.tmp
+__pycache__/
