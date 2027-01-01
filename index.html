@@ -178,12 +178,12 @@
       color: rgba(186, 188, 218, 0.72);
     }
 
-    /* Floating live caption */
+    /* Floating live caption — always cleanly ABOVE code panel! */
     .caption-wrap {
       position: fixed;
       left: 50%;
       transform: translateX(-50%);
-      bottom: 245px;
+      bottom: 282px;
       z-index: 9;
       text-align: center;
       width: min(92vw, 760px);
@@ -372,13 +372,12 @@
     }
     .beat-mark {
       position: absolute;
-      top: -2px;
+      top: 0;
       left: 41.6%;
-      width: 3px;
-      height: 10px;
-      border-radius: 2px;
-      background: var(--gold);
-      box-shadow: 0 0 6px var(--gold);
+      width: 2px;
+      height: 6px;
+      border-radius: 1px;
+      background: rgba(255, 212, 134, 0.72);
       pointer-events: none;
     }
     .time-txt {
@@ -390,7 +389,7 @@
     }
 
     /* Desktop widescreen layout: place code card elegantly bottom-left so full portrait shines center! */
-    @media (min-width: 1060px) {
+    @media (min-width: 1180px) {
       .code-panel {
         left: 28px;
         transform: none;
@@ -405,7 +404,7 @@
     @media (max-width: 600px) {
       .hide-sm { display: none; }
       .code-body { font-size: 9.5px; height: 118px; }
-      .caption-wrap { bottom: 230px; }
+      .caption-wrap { bottom: 268px; }
       .badge { font-size: 10px; top: 10px; right: 10px; }
     }
   </style>
@@ -841,14 +840,14 @@
     let fpsAcc = 0, fpsFrames = 0, fpsTime = 0;
 
     function portraitRect() {
-      const isWide = W >= 1060;
-      const maxH = isWide ? H * 0.86 : H * 0.62;
-      const maxW = isWide ? W * 0.62 : W * 0.96;
+      const isWide = W >= 1180;
+      const maxH = isWide ? H * 0.84 : H * 0.54;
+      const maxW = isWide ? W * 0.60 : W * 0.94;
       const aspect = assets.portrait ? assets.portrait.width / assets.portrait.height : 1.12;
       let ph = maxH, pw = ph * aspect;
       if (pw > maxW) { pw = maxW; ph = pw / aspect; }
-      const cx = isWide ? W * 0.55 : W * 0.5;
-      const cy = isWide ? H * 0.46 : H * 0.36;
+      const cx = isWide ? W * 0.56 : W * 0.5;
+      const cy = isWide ? H * 0.45 : H * 0.32;
       return { cx, cy, pw, ph, x: cx - pw * 0.5, y: cy - ph * 0.5 };
     }
 
