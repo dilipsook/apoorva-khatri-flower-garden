@@ -1,16 +1,17 @@
 # apoorva-khatri-flower-garden
 
-Full HD (`1080×1920`, 30 fps, H.264 + AAC) vertical flower garden → glowing petal-mosaic portrait tribute created using `akhatri.jpg`.
+Interactive 4K-crisp live flower garden → **21,979-petal** portrait experience for **Apoorva Khatri** (`akhatri.jpg`), with beat-reactive music, real-time particle vortex animations, interactive ripples, and one-shot playback (no auto-loop).
 
-## Live Showcase
+## Live Experience
 
-- **Watch online (GitHub Pages):** https://dilipsook.github.io/apoorva-khatri-flower-garden/
-- **Direct video file:** [`apoorva-khatri-garden-fullhd.mp4`](./apoorva-khatri-garden-fullhd.mp4)
-- **Source photo:** [`akhatri.jpg`](./akhatri.jpg)
+- **Launch interactive web experience:** https://dilipsook.github.io/apoorva-khatri-flower-garden/
+- **Download Full HD MP4:** [`apoorva-khatri-garden-fullhd.mp4`](./apoorva-khatri-garden-fullhd.mp4)
+- **Original source photo:** [`akhatri.jpg`](./akhatri.jpg)
 
-## Visual Sequence
+## Highlights
 
-1. **0.0s – 3.0s:** Overhead spiral dive into a luminous heart-shaped flower garden surrounded by soaring iridescent butterflies.
-2. **2.4s – 8.2s:** Moonlit night meadow glide past white daisies, golden roses, pink peonies, and purple cosmos under a glowing full moon.
-3. **7.48s – 11.7s:** Beat-synced petal vortex erupting into a starry indigo sky and coalescing into a portrait of `akhatri.jpg`.
-4. **11.7s – 18.0s:** Floating 12,697-petal portrait mosaic framed by glowing butterflies with live-typed `her-garden — three.js` code panel and `every flower led me to you` finale.
+- **Click-to-play with guaranteed sound** (MP3 + live Web Audio API beat reactivity).
+- **Plays once (no loop)** — holds softly alive on the glowing portrait with **Play Again**, **Pause/Play**, seekable timeline (beat-drop marker at `7.48s`), **Mute**, **Fullscreen**, and **Photo / Petals** crossfade toggle.
+- **21,979-petal portrait (`portrait_hd.webp`)** built directly from `akhatri.jpg`, plus **3,800 live 3D vortex petals (`petals.bin`)** rendered at full `devicePixelRatio` HiDPI clarity.
+- **Extra animations:** twinkling cosmos, drifting nebula, shooting stars, volumetric moon glow, foreground parallax flowers, glowing butterflies with sparkle trails, beat-drop supernova ring, golden starlight sweep at `14.3s`, and click/tap petal ripple bursts.
+- **Compact fast-loading web bundle:** ~3.1 MB total under [`assets/`](./assets/).
